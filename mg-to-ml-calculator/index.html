@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta Tags -->
+  <title>MG to ML Calculator — Convert Milligrams to Milliliters Instantly</title>
+  <meta name="title" content="MG to ML Calculator — Convert Milligrams to Milliliters Instantly" />
+  <meta name="description" content="Free MG to ML Calculator. Convert milligrams (mg) to milliliters (mL) using drug concentration. Get instant, accurate dosage conversions with step-by-step formulas, examples, and FAQs." />
+  <meta name="keywords" content="mg to ml calculator, milligrams to milliliters, mg ml conversion, dosage calculator, concentration calculator, medication conversion" />
+  <meta name="author" content="MG to ML Calculator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mgtomlcalculator.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mgtomlcalculator.com/" />
+  <meta property="og:title" content="MG to ML Calculator — Convert Milligrams to Milliliters Instantly" />
+  <meta property="og:description" content="Convert milligrams (mg) to milliliters (mL) using drug concentration. Instant, accurate dosage conversions with step-by-step formulas and examples." />
+  <meta property="og:image" content="https://mgtomlcalculator.com/og-image.png" />
+  <meta property="og:site_name" content="MG to ML Calculator" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://mgtomlcalculator.com/" />
+  <meta name="twitter:title" content="MG to ML Calculator — Convert Milligrams to Milliliters Instantly" />
+  <meta name="twitter:description" content="Convert milligrams (mg) to milliliters (mL) using drug concentration. Instant, accurate dosage conversions with formulas and examples." />
+  <meta name="twitter:image" content="https://mgtomlcalculator.com/og-image.png" />
+
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Preload critical CSS -->
+  <link rel="preload" href="style.css" as="style" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonts (non-blocking) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  </noscript>
+
+  <!-- WebApplication Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "MG to ML Calculator",
+    "url": "https://mgtomlcalculator.com/",
+    "description": "Free online calculator to convert milligrams (mg) to milliliters (mL) using drug concentration.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Breadcrumb Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mgtomlcalculator.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "MG to ML Calculator",
+        "item": "https://mgtomlcalculator.com/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert mg to mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "To convert milligrams (mg) to milliliters (mL), divide the amount in mg by the concentration in mg/mL. The formula is: mL = mg ÷ concentration (mg/mL)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do I need the concentration to convert mg to mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Milligrams measure mass and milliliters measure volume. They are not directly convertible without knowing how much drug is dissolved in each mL of liquid, which is the concentration (mg/mL)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the formula for mg to mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The formula is mL = mg ÷ concentration (mg/mL). For example, 250 mg at a concentration of 50 mg/mL equals 5 mL."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is 1 mg equal to 1 mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. 1 mg equals 1 mL only when the concentration is exactly 1 mg/mL. For any other concentration the volume will be different."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this calculator for any medication?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The calculator works for any liquid medication as long as you know the concentration printed on the label (mg/mL). Always confirm dosing with a healthcare professional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do I find the concentration of my medication?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The concentration is printed on the medication label or packaging, often shown as mg/mL, mg per 5 mL, or a percentage that can be converted to mg/mL."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert mg per 5 mL to mg/mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Divide the milligram amount by 5. For example, 125 mg per 5 mL equals 25 mg/mL."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this MG to ML Calculator free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, this calculator is completely free to use, works on all devices, and requires no sign-up."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate is the conversion?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The conversion is mathematically exact based on the values you enter. Accuracy in practice depends on entering the correct concentration from your medication label."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a percentage solution in mg/mL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 1% solution contains 1 gram per 100 mL, which equals 10 mg/mL. Multiply the percentage by 10 to get the concentration in mg/mL."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can this calculator replace medical advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. This tool is for educational and informational purposes only. Always consult a qualified healthcare provider or pharmacist before adjusting any medication dose."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#calculator" class="skip-link">Skip to calculator</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="MG to ML Calculator home">
+        <span class="logo-mark" aria-hidden="true">mL</span>
+        <span class="logo-text">MG&nbsp;→&nbsp;ML</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#calculator">Calculator</a>
+        <a href="#how-it-works">How it Works</a>
+        <a href="#examples">Examples</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb container" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">MG to ML Calculator</li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Free Online Dosage Tool</p>
+          <h1 id="hero-title">MG to ML Calculator</h1>
+          <p class="hero-sub">
+            Instantly convert <strong>milligrams (mg)</strong> to <strong>milliliters (mL)</strong>
+            using your medication's concentration. Accurate, fast, and completely free —
+            with step-by-step working you can trust.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary btn-lg">Start Converting</a>
+            <a href="#how-it-works" class="btn btn-ghost btn-lg">How it Works</a>
+          </div>
+          <ul class="hero-badges" aria-label="Key benefits">
+            <li>✓ No sign-up</li>
+            <li>✓ Works offline</li>
+            <li>✓ Mobile friendly</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Calculator ===== -->
+    <section id="calculator" class="calculator-section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="calc-card" role="region" aria-label="MG to ML conversion calculator">
+          <h2 id="calc-title" class="calc-title">Convert mg to mL</h2>
+
+          <form id="calc-form" novalidate>
+            <div class="field-group">
+              <div class="field">
+                <label for="amount">Amount (mg)</label>
+                <div class="input-wrap">
+                  <input
+                    type="number"
+                    id="amount"
+                    name="amount"
+                    inputmode="decimal"
+                    step="any"
+                    min="0"
+                    placeholder="e.g. 250"
+                    autocomplete="off"
+                    aria-describedby="amount-error"
+                  />
+                  <span class="unit">mg</span>
+                </div>
+                <p class="field-error" id="amount-error" role="alert" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="concentration">Concentration (mg/mL)</label>
+                <div class="input-wrap">
+                  <input
+                    type="number"
+                    id="concentration"
+                    name="concentration"
+                    inputmode="decimal"
+                    step="any"
+                    min="0"
+                    placeholder="e.g. 50"
+                    autocomplete="off"
+                    aria-describedby="concentration-error"
+                  />
+                  <span class="unit">mg/mL</span>
+                </div>
+                <p class="field-error" id="concentration-error" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field field-inline">
+                <label for="precision">Decimal places</label>
+                <select id="precision" name="precision">
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4" selected>4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                </select>
+              </div>
+              <label class="switch-field">
+                <input type="checkbox" id="instant-toggle" />
+                <span>Instant calculation</span>
+              </label>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" id="calc-btn" class="btn btn-primary btn-lg">
+                <span class="btn-label">Calculate</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+              <button type="button" id="swap-btn" class="btn btn-secondary">Swap</button>
+              <button type="reset" id="reset-btn" class="btn btn-ghost">Reset</button>
+            </div>
+          </form>
+
+          <!-- Result -->
+          <div id="result" class="result" hidden aria-live="polite">
+            <div class="result-head">
+              <span class="result-label">Result</span>
+              <button type="button" id="copy-btn" class="btn btn-copy" aria-label="Copy result">
+                📋 Copy
+              </button>
+            </div>
+            <p class="result-value"><span id="result-value">0</span> <span class="result-unit">mL</span></p>
+            <div class="result-steps">
+              <p class="result-formula"><strong>Formula:</strong> mL = mg ÷ concentration</p>
+              <p id="result-calc" class="result-calc"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- History -->
+        <div class="history-card" aria-labelledby="history-title">
+          <div class="history-head">
+            <h3 id="history-title">Calculation History</h3>
+            <button type="button" id="clear-history" class="btn btn-ghost btn-sm">Clear</button>
+          </div>
+          <ul id="history-list" class="history-list">
+            <li class="history-empty">No calculations yet. Your recent conversions will appear here.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <h2 id="benefits-title" class="section-title">Why Use This MG to ML Calculator?</h2>
+        <div class="cards-grid">
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">⚡</div>
+            <h3>Instant &amp; Accurate</h3>
+            <p>Get precise mg-to-mL conversions in real time with mathematically exact results to up to 6 decimal places.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">📐</div>
+            <h3>Shows the Working</h3>
+            <p>Every result comes with the formula and a step-by-step breakdown so you understand exactly how it was calculated.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">📱</div>
+            <h3>Works Everywhere</h3>
+            <p>Fully responsive and offline-capable. Use it on your phone, tablet, or desktop without installing anything.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">🔒</div>
+            <h3>Private &amp; Free</h3>
+            <p>No accounts, no tracking of your data. History is stored locally on your device and never leaves your browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it Works ===== -->
+    <section id="how-it-works" class="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title" class="section-title">How It Works</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>Enter the amount in mg</h3>
+              <p>Type the dose your prescription calls for in milligrams — for example, 250&nbsp;mg.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>Enter the concentration</h3>
+              <p>Find the concentration on your medication label (mg/mL) and enter it — for example, 50&nbsp;mg/mL.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>Get your volume in mL</h3>
+              <p>The calculator divides the dose by the concentration and instantly shows the volume to draw up.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Formula ===== -->
+    <section id="formula" class="formula-section" aria-labelledby="formula-title">
+      <div class="container">
+        <h2 id="formula-title" class="section-title">The MG to ML Conversion Formula</h2>
+        <div class="formula-box">
+          <p class="formula-main">mL = mg ÷ concentration (mg/mL)</p>
+        </div>
+        <p class="formula-note">
+          Because milligrams measure <strong>mass</strong> and milliliters measure <strong>volume</strong>,
+          you always need a concentration to bridge the two. The concentration tells you how many
+          milligrams of active drug are contained in each milliliter of liquid.
+        </p>
+        <div class="formula-rearrange">
+          <h3>Rearranging the formula</h3>
+          <ul>
+            <li><strong>Volume:</strong> mL = mg ÷ concentration</li>
+            <li><strong>Dose:</strong> mg = mL × concentration</li>
+            <li><strong>Concentration:</strong> mg/mL = mg ÷ mL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Examples ===== -->
+    <section id="examples" class="examples" aria-labelledby="examples-title">
+      <div class="container">
+        <h2 id="examples-title" class="section-title">Worked Examples</h2>
+        <p class="section-lead">Tap any example to load it straight into the calculator.</p>
+        <div class="examples-grid">
+          <button type="button" class="example-card" data-mg="250" data-conc="50">
+            <span class="example-input">250 mg at 50 mg/mL</span>
+            <span class="example-result">= 5 mL</span>
+            <span class="example-work">250 ÷ 50 = 5</span>
+          </button>
+          <button type="button" class="example-card" data-mg="500" data-conc="100">
+            <span class="example-input">500 mg at 100 mg/mL</span>
+            <span class="example-result">= 5 mL</span>
+            <span class="example-work">500 ÷ 100 = 5</span>
+          </button>
+          <button type="button" class="example-card" data-mg="125" data-conc="25">
+            <span class="example-input">125 mg at 25 mg/mL</span>
+            <span class="example-result">= 5 mL</span>
+            <span class="example-work">125 ÷ 25 = 5</span>
+          </button>
+          <button type="button" class="example-card" data-mg="1000" data-conc="250">
+            <span class="example-input">1000 mg at 250 mg/mL</span>
+            <span class="example-result">= 4 mL</span>
+            <span class="example-work">1000 ÷ 250 = 4</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Educational Content ===== -->
+    <section id="learn" class="learn" aria-labelledby="learn-title">
+      <div class="container">
+        <h2 id="learn-title" class="section-title">Understanding MG and ML</h2>
+
+        <div class="learn-block">
+          <h3>What is a milligram (mg)?</h3>
+          <p>
+            A milligram is a unit of <strong>mass</strong> (weight) equal to one-thousandth of a gram.
+            In medicine, mg describes how much active drug substance is present — the "strength" of a dose.
+          </p>
+        </div>
+
+        <div class="learn-block">
+          <h3>What is a milliliter (mL)?</h3>
+          <p>
+            A milliliter is a unit of <strong>volume</strong> equal to one-thousandth of a liter.
+            For liquid medications, mL tells you how much liquid to measure, draw into a syringe, or pour.
+          </p>
+        </div>
+
+        <div class="learn-block">
+          <h3>The difference between mg and mL</h3>
+          <p>
+            Milligrams and milliliters measure two different things — mass versus volume — so they
+            cannot be converted directly. One milliliter of a strong solution contains far more
+            milligrams than one milliliter of a weak one. The bridge between them is concentration.
+          </p>
+        </div>
+
+        <div class="learn-block">
+          <h3>Why concentration matters</h3>
+          <p>
+            Concentration (mg/mL) states how many milligrams of drug are dissolved in each milliliter
+            of liquid. Without it, the same 250&nbsp;mg dose could be 2.5&nbsp;mL, 5&nbsp;mL, or 10&nbsp;mL.
+            Always read the concentration directly from the label before measuring.
+          </p>
+        </div>
+
+        <div class="learn-block">
+          <h3>Common medication examples</h3>
+          <ul class="learn-list">
+            <li><strong>Amoxicillin suspension</strong> — often 250 mg/5 mL (50 mg/mL).</li>
+            <li><strong>Paracetamol/acetaminophen syrup</strong> — commonly 120 mg/5 mL (24 mg/mL).</li>
+            <li><strong>Ibuprofen suspension</strong> — typically 100 mg/5 mL (20 mg/mL).</li>
+            <li><strong>Injectable solutions</strong> — frequently labeled directly as mg/mL.</li>
+          </ul>
+        </div>
+
+        <div class="learn-block">
+          <h3>Mistakes to avoid</h3>
+          <ul class="learn-list">
+            <li>Assuming 1 mg always equals 1 mL — only true at 1 mg/mL.</li>
+            <li>Confusing "mg per 5 mL" with "mg per mL" — divide by 5 first.</li>
+            <li>Mixing up concentration units (percentage vs. mg/mL).</li>
+            <li>Rounding too aggressively for small pediatric doses.</li>
+            <li>Entering a concentration of zero — division by zero is impossible.</li>
+          </ul>
+        </div>
+
+        <div class="disclaimer" role="note">
+          <h3>⚕️ Medical Disclaimer</h3>
+          <p>
+            This MG to ML Calculator is provided for <strong>educational and informational purposes only</strong>
+            and is not a substitute for professional medical advice, diagnosis, or treatment. Dosing errors can be
+            dangerous. Always verify any calculation and consult a qualified physician, pharmacist, or healthcare
+            provider before preparing or administering any medication.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do I convert mg to mL?</summary>
+            <p>Divide the amount in milligrams by the concentration in mg/mL. The formula is mL = mg ÷ concentration. For example, 250 mg at 50 mg/mL = 5 mL.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why do I need the concentration to convert mg to mL?</summary>
+            <p>Milligrams measure mass and milliliters measure volume. They are not directly convertible without knowing how much drug is dissolved in each mL of liquid — that's the concentration.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the formula for mg to mL?</summary>
+            <p>mL = mg ÷ concentration (mg/mL). To go the other way, mg = mL × concentration.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is 1 mg equal to 1 mL?</summary>
+            <p>Only when the concentration is exactly 1 mg/mL. For any other concentration the volume will differ.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use this calculator for any medication?</summary>
+            <p>Yes, for any liquid medication where you know the concentration in mg/mL. Always confirm dosing with a healthcare professional.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where do I find the concentration of my medication?</summary>
+            <p>It's printed on the label or packaging, often as mg/mL, mg per 5 mL, or a percentage that converts to mg/mL.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I convert mg per 5 mL to mg/mL?</summary>
+            <p>Divide the milligram amount by 5. For example, 125 mg per 5 mL = 25 mg/mL.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is this MG to ML Calculator free?</summary>
+            <p>Yes — completely free, works on all devices, and requires no sign-up.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How accurate is the conversion?</summary>
+            <p>It's mathematically exact for the values you enter. Real-world accuracy depends on entering the correct concentration from your label.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is a percentage solution in mg/mL?</summary>
+            <p>A 1% solution contains 1 gram per 100 mL, which equals 10 mg/mL. Multiply the percentage by 10 to get mg/mL.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I convert mL back to mg?</summary>
+            <p>Yes. Multiply the volume in mL by the concentration: mg = mL × concentration (mg/mL).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can this calculator replace medical advice?</summary>
+            <p>No. It's for educational purposes only. Always consult a qualified healthcare provider or pharmacist before adjusting any dose.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Related Calculators / Internal Links ===== -->
+    <section class="related" aria-labelledby="related-title">
+      <div class="container">
+        <h2 id="related-title" class="section-title">Related Calculators</h2>
+        <div class="related-grid">
+          <a href="/ml-to-mg-calculator" class="related-card">
+            <h3>ML to MG Calculator</h3>
+            <p>Convert milliliters back to milligrams using concentration.</p>
+          </a>
+          <a href="/mcg-to-mg-calculator" class="related-card">
+            <h3>MCG to MG Calculator</h3>
+            <p>Convert micrograms to milligrams quickly and accurately.</p>
+          </a>
+          <a href="/dosage-calculator" class="related-card">
+            <h3>Dosage Calculator</h3>
+            <p>Work out doses by body weight (mg/kg) for safe administration.</p>
+          </a>
+          <a href="/iv-drip-rate-calculator" class="related-card">
+            <h3>IV Drip Rate Calculator</h3>
+            <p>Calculate IV infusion drip rates in drops per minute.</p>
+          </a>
+          <a href="/percentage-to-mgml-calculator" class="related-card">
+            <h3>% to mg/mL Calculator</h3>
+            <p>Convert percentage solutions into mg/mL concentrations.</p>
+          </a>
+          <a href="/units-to-ml-calculator" class="related-card">
+            <h3>Units to ML Calculator</h3>
+            <p>Convert insulin or drug units into milliliters.</p>
+          </a>
+        </div>
+
+        <div class="internal-links">
+          <h3>Helpful Guides</h3>
+          <ul>
+            <li><a href="/guides/reading-medication-labels">How to read medication labels</a></li>
+            <li><a href="/guides/understanding-concentration">Understanding drug concentration</a></li>
+            <li><a href="/guides/pediatric-dosing">A guide to pediatric liquid dosing</a></li>
+            <li><a href="/guides/syringe-measurement">Measuring doses with a syringe</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <h2 id="cta-title">Ready to convert your dose?</h2>
+        <p>Get an accurate mg to mL conversion in seconds — free, private, and always available.</p>
+        <a href="#calculator" class="btn btn-primary btn-lg">Open the Calculator</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">mL</span>
+        <p>MG to ML Calculator — fast, free, and accurate dosage conversions.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#calculator">Calculator</a>
+        <a href="#formula">Formula</a>
+        <a href="#examples">Examples</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer-legal">
+        © <span id="year">2026</span> MG to ML Calculator. For educational use only — not medical advice.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast container -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
